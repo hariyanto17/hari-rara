@@ -574,6 +574,13 @@ function App() {
   }
 
   const handleOpenInvitation = () => {
+    if (
+      !document.fullscreenElement &&
+      document.documentElement.requestFullscreen
+    ) {
+      void document.documentElement.requestFullscreen().catch(() => {})
+    }
+
     setIsOpened(true)
     setAudioPlaybackError('')
 
