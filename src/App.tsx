@@ -726,7 +726,7 @@ function App() {
         <img
           src="/cover.png"
           alt=""
-          className={`h-full max-h-[min(44svh,24rem)] w-auto max-w-[min(82vw,18rem)] object-contain transition-all duration-700 ease-in-out motion-reduce:transition-none ${isOpened ? 'scale-95 opacity-0 blur-sm' : 'scale-100 opacity-100 blur-0'}`}
+          className={`h-full max-h-[min(44svh,24rem)] w-auto max-w-[min(82vw,18rem)] object-contain transition-all duration-700 ease-in-out motion-reduce:transition-none [@media(max-height:700px)]:max-h-[30svh] [@media(max-height:600px)]:max-h-[26svh] ${isOpened ? 'scale-95 opacity-0 blur-sm' : 'scale-100 opacity-100 blur-0'}`}
         />
       </div>
 
@@ -870,8 +870,9 @@ function App() {
             className="relative z-10 flex min-h-svh items-center justify-center px-5 py-20 text-center sm:px-8"
           >
             <div
+              data-section-scroll
               aria-hidden={!showEventCard}
-              className={`w-full max-w-2xl space-y-3 rounded-3xl border border-amber-100/25 bg-[#351019]/75 px-5 py-5 shadow-2xl backdrop-blur-md transition-opacity duration-500 sm:px-10 sm:py-7 ${showEventCard ? 'opacity-100' : 'pointer-events-none opacity-0'}`}
+              className={`max-h-[calc(100svh-10rem)] w-full max-w-2xl space-y-3 overflow-y-auto overscroll-contain rounded-3xl border border-amber-100/25 bg-[#351019]/75 px-5 py-5 shadow-2xl backdrop-blur-md transition-opacity duration-500 sm:px-10 sm:py-7 ${showEventCard ? 'opacity-100' : 'pointer-events-none opacity-0'}`}
             >
               <h2 className="font-script text-4xl leading-tight text-amber-100 sm:text-5xl">
                 Acara Pernikahan
