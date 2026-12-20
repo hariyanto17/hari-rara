@@ -62,7 +62,7 @@ const sectionOrder: ActiveSection[] = [
   'hadiah',
   'penutup',
 ]
-const bankAccountNumber = '510601012269538'
+const bankAccountNumber = '040301099609502'
 const galleryImages = [
   '/galery/1.JPG',
   '/galery/2.jpeg',
