@@ -1013,7 +1013,7 @@ function App() {
                     Resepsi
                   </h3>
                   <p className="text-[0.7rem] text-amber-50 sm:text-xs">
-                    Pukul 12.00 WITA
+                    Pukul 12.00 WITA - Selesai
                   </p>
                 </div>
               </div>
