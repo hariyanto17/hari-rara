@@ -123,7 +123,9 @@ function getInviteeName() {
 }
 
 function getInviteeAddress() {
-  return new URLSearchParams(window.location.search).get("address")?.trim() ?? "";
+  return (
+    new URLSearchParams(window.location.search).get("address")?.trim() ?? ""
+  );
 }
 
 function InstagramMark() {
@@ -835,9 +837,12 @@ function App() {
               </p>
             )}
             {inviteeAddress && (
-              <p className="text-sm text-amber-50/90 sm:text-base">
-                {inviteeAddress}
-              </p>
+              <>
+                <p className="text-sm text-amber-50/90 sm:text-base">Di</p>
+                <p className="text-sm text-amber-50/90 sm:text-base">
+                  {inviteeAddress}
+                </p>
+              </>
             )}
           </div>
           <button
