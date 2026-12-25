@@ -122,6 +122,10 @@ function getInviteeName() {
   return `${firstCharacter.toLocaleUpperCase("id-ID")}${remainingCharacters.join("")}`;
 }
 
+function getInviteeAddress() {
+  return new URLSearchParams(window.location.search).get("address")?.trim() ?? "";
+}
+
 function InstagramMark() {
   return (
     <svg
@@ -157,6 +161,7 @@ function getCountdown() {
 
 function App() {
   const inviteeName = getInviteeName();
+  const inviteeAddress = getInviteeAddress();
   const [isOpened, setIsOpened] = useState(false);
   const [hasSlidAway, setHasSlidAway] = useState(false);
   const [showInvitation, setShowInvitation] = useState(false);
@@ -827,6 +832,11 @@ function App() {
             {inviteeName && (
               <p className="text-xl font-semibold text-amber-50 sm:text-2xl">
                 {inviteeName}
+              </p>
+            )}
+            {inviteeAddress && (
+              <p className="text-sm text-amber-50/90 sm:text-base">
+                {inviteeAddress}
               </p>
             )}
           </div>
